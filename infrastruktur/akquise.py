@@ -37,7 +37,7 @@ from kundenpaket.dokumente import anbieterdaten, datum_lang, preise  # noqa: E40
 from vertrieb.erfassung import lead_id as vertrieb_lead_id, telefon_norm  # noqa: E402
 
 BASIS = Path(__file__).resolve().parent
-VORLAGEN = BASIS / "vorlagen" / "akquise"
+VORLAGEN = BASIS / "kundenpaket" / "vorlagen" / "akquise"
 PROJEKT = Path("/mnt/project-files")
 GESAMTLISTE = PROJEKT / "leads" / "wellen" / "Gesamtliste_Wellen.xlsx"
 PIPELINE = PROJEKT / "leads" / "vertrieb" / "pipeline.db"
